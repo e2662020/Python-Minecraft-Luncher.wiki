@@ -1,1 +1,1 @@
-Welcome to the Python-Minecraft-Luncher wiki!
+欢迎您来到PML的开发文档，目前仍在编写，我们会尽快更新的
